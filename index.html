@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+  <style>
+    body { margin: 0; overflow: hidden; background-color: #e3f2fd; }
+    
+    /* 設定網頁背景 */
+    #bg-frame {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      z-index: 1; /* 放在最底層 */
+    }
+
+    /* 確保 p5 畫布在最上層且不影響滑鼠點擊 */
+    canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 10; 
+      pointer-events: none; 
+    }
+  </style>
+</head>
+<body>
+  <iframe id="bg-frame" src="https://www.et.tku.edu.tw/"></iframe>
+  
+  <script src="sketch.js"></script>
+</body>
+</html>
